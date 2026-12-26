@@ -11,6 +11,7 @@ class ChatAPP extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: Custom_Light_Theme(),
       darkTheme: Custom_Dark_Theme(),
+      // themeMode: ThemeMode.dark,
       themeMode: ThemeMode.light,
       home: SplashScreen(),
     );

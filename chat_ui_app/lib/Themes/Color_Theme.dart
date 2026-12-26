@@ -17,13 +17,13 @@ ThemeData Custom_Light_Theme() {
           surface: K_White_Input_Color,
         ),
 
-    // // AppBar
-    // appBarTheme: const AppBarTheme(
-    //   backgroundColor: K_Main_Background_Light_Color,
-    //   foregroundColor: K_Grey_Color,
-    //   elevation: 0,
-    //   centerTitle: true,
-    // ),
+    // AppBar
+    appBarTheme: const AppBarTheme(
+      backgroundColor: K_Main_Background_Light_Color,
+      foregroundColor: K_Grey_Color,
+      elevation: 0,
+      centerTitle: false,
+    ),
 
     // // Text
     // textTheme: const TextTheme(
@@ -64,13 +64,13 @@ ThemeData Custom_Dark_Theme() {
           surface: K_White_Input_Color,
         ),
 
-    // // AppBar
-    // appBarTheme: const AppBarTheme(
-    //   backgroundColor: K_Main_Background_Light_Color,
-    //   foregroundColor: K_Grey_Color,
-    //   elevation: 0,
-    //   centerTitle: true,
-    // ),
+    // AppBar
+    appBarTheme: const AppBarTheme(
+      backgroundColor: K_Main_Background_Dark_Color,
+      foregroundColor: K_Grey_Color,
+      elevation: 0,
+      centerTitle: false,
+    ),
 
     // // Text
     // textTheme: const TextTheme(
