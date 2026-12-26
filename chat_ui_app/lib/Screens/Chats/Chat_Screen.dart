@@ -1,5 +1,6 @@
 import 'package:chat_ui_app/Local_Data_Base/last_chats.dart';
 import 'package:chat_ui_app/Models/Chat_Model.dart';
+import 'package:chat_ui_app/Screens/Message/Message_Screen.dart';
 import 'package:chat_ui_app/Themes/Const_Colors.dart';
 import 'package:chat_ui_app/widgets/Chats_AppBar_widget.dart';
 import 'package:chat_ui_app/widgets/chat__switcher.dart';
@@ -55,7 +56,14 @@ class _ChatScreenState extends State<ChatScreen> {
                         itemBuilder: (context, index) {
                           ChatModel element = LastChats.last_chats[index];
                           return ListTile(
-                            onTap: () {},
+                            onTap: () {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                  builder: (context) => MessageScreen(msg: element,),
+                                ),
+                              );
+                            },
                             leading: Image.asset(element.imgSrc),
                             title: Text(
                               element.name,
